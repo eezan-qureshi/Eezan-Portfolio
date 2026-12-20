@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eezan Ahmed Qureshi | AI & Software Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1019;--panel:#121a28;--line:#25314a;--ink:#e9eef8;--muted:#8e9bb8;--amber:#ffb020;--steel:#4f8cff;--ok:#3ddc97;--grid:rgba(79,140,255,.07)}
+:root[data-theme="light"]{--bg:#eef1f6;--panel:#ffffff;--line:#d3dae8;--ink:#0b1019;--muted:#546080;--amber:#c76a00;--steel:#2563d6;--ok:#12805a;--grid:rgba(37,99,214,.07)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Barlow",system-ui,sans-serif;overflow-x:hidden;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;margin:0;line-height:1.02;letter-spacing:.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.mono{font-family:"JetBrains Mono",monospace}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--amber);z-index:60}
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font:800 26px "Barlow Condensed";text-decoration:none;letter-spacing:.03em}
+.logo b{color:var(--amber)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:6px 12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap}
+nav ul a:hover,nav ul a.on{color:var(--ink);border-color:var(--amber)}
+.tools{display:flex;gap:8px}
+.sq{border:1px solid var(--line);background:var(--panel);color:var(--ink);height:38px;min-width:38px;padding:0 12px;border-radius:8px;cursor:pointer;font:600 13px "JetBrains Mono"}
+.sq:hover{border-color:var(--amber)}
+.hero{padding:84px 0 56px}
+.tag-line{display:inline-flex;gap:8px;align-items:center;font:400 14px "JetBrains Mono";color:var(--ok);border:1px solid var(--line);background:var(--panel);padding:5px 12px;border-radius:6px;margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero h1{font-size:clamp(56px,11vw,138px);font-weight:800;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--amber)}
+.type{font:600 clamp(18px,2.6vw,26px) "JetBrains Mono";margin:18px 0 18px;min-height:1.5em;color:var(--steel)}
+.type:after{content:"▍";margin-left:2px;animation:blink 1s steps(1) infinite;color:var(--amber)}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{border:2px solid var(--amber);cursor:pointer;font:700 16px "Barlow";padding:12px 26px;border-radius:8px;text-decoration:none;display:inline-block;letter-spacing:.04em;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--steel)}
+.btn.p{background:var(--amber);color:#0b1019}
+.btn.s{background:transparent;color:var(--ink);border-color:var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:56px}
+.stat{background:var(--panel);padding:22px 18px}
+.stat b{display:block;font:800 52px "Barlow Condensed";color:var(--amber);line-height:1}
+.stat span{color:var(--muted);font-size:15px}
+section{padding:64px 0}
+.title{font-size:clamp(38px,6vw,64px);text-transform:uppercase;margin-bottom:10px}
+.title:before{content:"";display:inline-block;width:14px;height:.7em;background:var(--amber);margin-right:14px;transform:skewX(-14deg)}
+.sub{color:var(--muted);margin:0 0 30px;max-width:60ch}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.edu div{padding:10px 0;border-bottom:1px solid var(--line)}
+.edu div:last-child{border:0}
+.edu b{font:700 21px "Barlow Condensed"}
+.edu span{display:block;color:var(--muted);font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.pill{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:7px 16px;border-radius:6px;font:600 14px "JetBrains Mono";cursor:pointer}
+.pill:hover{border-color:var(--amber)}
+.pill.on{background:var(--amber);color:#0b1019;border-color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;text-align:left;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,176,32,.16),transparent 60%);opacity:0;transition:opacity .25s}
+.card:hover{border-color:var(--amber);transform:translateY(-4px)}
+.card:hover:before{opacity:1}
+.card>*{position:relative}
+.num{font:800 54px "Barlow Condensed";color:var(--line);line-height:.8}
+.card h3{font-size:30px;text-transform:uppercase}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tag{font:400 12.5px "JetBrains Mono";border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--muted)}
+.tag.hit{background:var(--amber);color:#0b1019;border-color:var(--amber)}
+.empty{color:var(--muted);padding:14px 0;grid-column:1/-1}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.sk h3{font-size:24px;text-transform:uppercase;margin-bottom:14px;color:var(--steel)}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 13.5px "JetBrains Mono";padding:6px 11px;border-radius:5px;cursor:pointer;margin:0 6px 8px 0;transition:transform .12s}
+.chip:hover{border-color:var(--amber);color:var(--amber);transform:translateY(-3px)}
+.xp{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 18px 26px}
+.job:before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;background:var(--bg);border:2px solid var(--amber);border-radius:50%}
+.job button{width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;color:inherit;font:inherit;cursor:pointer}
+.job button:hover,.job.open button{border-color:var(--amber)}
+.job h3{font-size:26px;text-transform:uppercase}
+.job small{display:block;color:var(--muted);font:400 13.5px "JetBrains Mono"}
+.job ul{display:none;margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.job.open ul{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cert{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:10px}
+.cert:before{content:"✓";color:var(--ok);font-weight:700}
+.tr ul{color:var(--muted);padding-left:20px;margin:10px 0 0}
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+.links{display:grid;gap:12px}
+.links a{background:var(--panel);border:1px solid var(--line);padding:16px 18px;border-radius:10px;text-decoration:none;font:600 15px "JetBrains Mono";transition:transform .2s,border-color .2s;overflow-wrap:anywhere}
+.links a:hover{transform:translateX(8px);border-color:var(--amber)}
+form{display:grid;gap:14px}
+label{font:600 14px "JetBrains Mono";display:grid;gap:6px;color:var(--muted)}
+input,textarea{font:400 16px "Barlow";padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,textarea:focus{border-color:var(--amber);outline:0}
+.status{min-height:24px;font:600 14px "JetBrains Mono";color:var(--ok)}
+footer{text-align:center;color:var(--muted);padding:34px 0 110px;border-top:1px solid var(--line);font:400 13.5px "JetBrains Mono"}
+dialog{border:1px solid var(--amber);border-radius:14px;padding:28px;max-width:560px;width:calc(100% - 32px);background:var(--panel);color:var(--ink)}
+dialog::backdrop{background:rgba(5,8,14,.72);backdrop-filter:blur(4px)}
+dialog h3{font-size:38px;text-transform:uppercase;margin:6px 0 12px}
+dialog p{color:var(--muted)}
+#pal{padding:0;max-width:560px;top:12vh;margin:0 auto}
+#pal input{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 20px;font:400 16px "JetBrains Mono"}
+#pal ul{list-style:none;margin:0;padding:8px;max-height:340px;overflow-y:auto}
+#pal li{padding:10px 14px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+#pal li.sel{background:var(--amber);color:#0b1019}
+#pal li span{font:400 12.5px "JetBrains Mono";opacity:.7}
+#fab{position:fixed;right:20px;bottom:20px;z-index:40;height:54px;padding:0 20px;border-radius:10px;border:2px solid var(--amber);cursor:pointer;background:var(--panel);color:var(--amber);font:700 15px "JetBrains Mono";box-shadow:5px 5px 0 var(--steel)}
+#term{position:fixed;right:20px;bottom:88px;z-index:40;width:min(430px,calc(100% - 40px));background:#070b12;color:#d7e2f7;border:1px solid var(--line);border-radius:12px;display:none;flex-direction:column;box-shadow:0 24px 70px rgba(0,0,0,.55);overflow:hidden;font:400 14px/1.55 "JetBrains Mono"}
+#term.open{display:flex}
+.tbar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:1px solid #25314a;color:#8e9bb8;font-size:12.5px}
+.tbar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
+#tlog{height:260px;overflow-y:auto;padding:12px 14px;white-space:pre-wrap;word-break:break-word}
+#tlog .u{color:#ffb020}#tlog .b{color:#d7e2f7}#tlog .e{color:#8e9bb8}
+#tf{display:flex;gap:8px;align-items:center;padding:10px 14px;border-top:1px solid #25314a}
+#tf span{color:#3ddc97}
+#ti{background:transparent;border:0;color:#fff;font:inherit;padding:0;flex:1;outline:0}
+.rev{opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s}
+.rev.in{opacity:1;transform:none}
+@media (max-width:800px){.about,.two,.contact{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.hero{padding-top:44px}.kbd{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rev{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="wrap">
+<a class="logo" href="#top">EEZAN<b>.</b></a>
+<ul id="menu"><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+<div class="tools"><button class="sq" id="palBtn" aria-label="Open command menu">⌘ <span class="kbd">Ctrl K</span></button><button class="sq" id="theme" aria-label="Switch light or dark theme">☾</button></div>
+</div></nav>
+
+<main id="top">
+<div class="wrap hero">
+<div class="tag-line"><span class="dot"></span> open to internships &amp; junior roles</div>
+<h1>Eezan <em>Ahmed</em><br>Qureshi</h1>
+<div class="type" id="type"></div>
+<p class="lead" id="summary"></p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><button class="btn s" id="palBtn2">Press Ctrl K to explore</button></div>
+<div class="stats" id="stats"></div>
+</div>
+
+<section id="about"><div class="wrap">
+<h2 class="title rev">About</h2>
+<div class="about rev"><div id="aboutText"></div><div class="panel edu" id="edu"></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2 class="title rev">Projects</h2>
+<p class="sub rev">Click a card for details and the GitHub link. Click any skill below to filter projects by it.</p>
+<div class="pills" id="filters"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="title rev">Skills</h2>
+<p class="sub rev">Tap a skill to see which projects use it.</p>
+<div class="skills" id="skillGrid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="title rev">Experience</h2>
+<p class="sub rev">Click a role to expand it.</p>
+<div class="xp rev" id="xp"></div>
+</div></section>
+
+<section id="learning"><div class="wrap two">
+<div class="rev"><h2 class="title" style="font-size:44px">Training</h2><div class="panel tr" id="train"></div></div>
+<div class="rev"><h2 class="title" style="font-size:44px">Certifications</h2><div class="panel" id="certs"></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="title rev">Contact</h2>
+<p class="sub rev">Looking for an IT, software, data or AI-focused role. Send a message.</p>
+<div class="contact rev">
+<div class="links" id="links"></div>
+<form id="form">
+<label>name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>message<textarea name="message" rows="4" required minlength="3" maxlength="1500"></textarea></label>
+<button class="btn p" type="submit">Send message</button>
+<div class="status" id="status" role="status"></div>
+</form>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Eezan Ahmed Qureshi · Karachi, Pakistan</footer>
+
+<dialog id="dlg"></dialog>
+<dialog id="pal"><input id="pi" placeholder="Type a command..." aria-label="Command"><ul id="pl"></ul></dialog>
+<button id="fab" aria-label="Open terminal chat">&gt;_ ask</button>
+<div id="term" role="dialog" aria-label="Terminal chat">
+<div class="tbar"><i></i><i></i><i></i><span>eezan@portfolio ~</span></div>
+<div id="tlog" aria-live="polite"><span class="e">Type "help" or ask anything about Eezan.</span></div>
+<form id="tf"><span>$</span><input id="ti" maxlength="300" autocomplete="off" aria-label="Terminal input" placeholder="help"></form>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const PROFILE_DATA={"name":"Eezan Ahmed Qureshi","roles":["AI Agent Developer","RAG & LLM Builder","Data & ML Student","Software Problem Solver"],"summary":"Computer Science student with a versatile foundation in software development, data analysis, machine learning, web technologies, databases and AI applications.","about":["I’m a Computer Science student at Mohammad Ali Jinnah University (MAJU), Karachi. My academic projects cover data exploration, predictive modelling, retrieval-augmented generation (RAG) and multi-agent systems.","Alongside tech, I have worked in a banking HR environment, designed newspaper layouts and taught in a classroom. I’m adaptable, detail-oriented and eager to contribute to IT, software, data or AI-focused roles while continuously developing practical skills."],"stats":[{"n":4,"label":"AI projects"},{"n":13,"label":"week AI training"},{"n":3,"label":"work roles"},{"n":9,"label":"certs & badges"}],"links":{"github":"https://github.com/eezan-qureshi","linkedin":"https://www.linkedin.com/in/eezan-qureshi-b1590940b","email":"eezanfrr1@gmail.com","phone":"+92 321 2288038"},"projects":[{"id":"voice","num":1,"cat":"agent","title":"Business Voice Agent","short":"Roman Urdu voice assistant for shop records.","long":"A business voice assistant that takes Roman Urdu voice or text commands and uses LLM agents with speech recognition to manage udhaar, cash sales, inventory and collection records.","tech":["LLM Agents","Speech Recognition","Roman Urdu","Voice"],"github":"https://github.com/eezan-qureshi/Business_Voice_Agent.git"},{"id":"trip","num":2,"cat":"agent","title":"Trip Planner Agent","short":"Multi-agent planner with human approval.","long":"A LangGraph and Streamlit multi-agent planner with budget tools, itinerary generation, a supervisor agent, human approval step and SQLite memory.","tech":["LangGraph","Streamlit","SQLite","Multi-Agent","Tool Calling"],"github":"https://github.com/eezan-qureshi/Trip-Planner-Agent-Langgraph.git"},{"id":"bank","num":3,"cat":"rag","title":"My Bank RAG Chatbot","short":"PDF-based banking chatbot with an evaluation dashboard.","long":"A PDF-based RAG chatbot built with Streamlit, ChromaDB and Groq. It has SQLite chat memory, English and Roman Urdu support, and an evaluation dashboard.","tech":["RAG","Streamlit","ChromaDB","Groq","SQLite","Roman Urdu"],"github":"https://github.com/eezan-qureshi/My-Bank-RAG-Chatbot.git"},{"id":"study","num":4,"cat":"agent","title":"Study Buddy (CrewAI)","short":"Four-agent study assistant.","long":"A four-agent CrewAI study assistant with a Researcher, Explainer, Quiz Maker and Reviewer, wrapped in a Streamlit interface.","tech":["CrewAI","Multi-Agent","Streamlit"],"github":"https://github.com/eezan-qureshi/Study-Buddy-Crewai.git"}],"experience":[{"role":"HR Intern","org":"Habib Metro Bank, Head Office","when":"Aug 2026 – Sep 2026","points":["Assisted with daily HR operations, documentation and office coordination.","Worked on employee profiling and verification, and gained practical exposure to banking software systems."]},{"role":"Newspaper Designer","org":"Business Recorder","when":"Oct 2025 – Mar 2026","points":["Designed newspaper layouts and coordinated with the editorial team.","Completed assigned work accurately and met publication deadlines."]},{"role":"Teaching","org":"Institute of Commerce & Science","when":"Sep 2023 – May 2024","points":["Taught students in a classroom environment.","Strengthened communication, presentation and classroom management skills."]}],"training":{"title":"Python for AI","where":"Ashreitech Academy, NASTP","points":["13-week training covering Python, OOP, NumPy, Pandas, EDA, visualization, classical ML and neural networks.","Covered PyTorch, CNNs, NLP, LLMs, transformers, prompting, LLM APIs, embeddings, vector databases and RAG pipelines.","Practiced AI agents, tool calling, MCP, LangGraph and voice integrations."]},"education":[{"title":"BS Computer Science","where":"Mohammad Ali Jinnah University (MAJU), Karachi","note":"Currently enrolled"},{"title":"Intermediate","where":"St. Patrick’s College, Karachi","note":""},{"title":"Matriculation","where":"Rose Petal School, Karachi","note":""}],"skills":[{"group":"Programming & Web","items":["Python","C++","SQL","HTML/CSS","WordPress"]},{"group":"Data & ML","items":["NumPy","Pandas","EDA","Matplotlib","Seaborn","Scikit-learn","PyTorch","Machine Learning","Deep Learning","NLP"]},{"group":"AI Engineering","items":["LLMs","RAG","Embeddings","Vector Databases","LangChain","LangGraph","CrewAI","MCP","Tool Calling"]},{"group":"Professional","items":["Teamwork","Communication","Microsoft Office"]}],"certs":["Introduction to Modern Database Systems — Saylor Academy","Industrial Networking Essentials — Cisco Networking Academy","SEO — DigiSkills.pk","Web Development (WordPress) — DigiSkills.pk, JDC Foundation","HTML5 with Responsive Web Design — Aptech Computer Education","Freelancing — DigiSkills.pk","Video Editing, Animation and Vlogging — DigiSkills.pk","Microsoft Badge: Discover Data Analysis (Aug 2026)","Microsoft Badge: Get Started Building with Power BI (Aug 2026)"],"languages":["English","Urdu"]};
+let D=PROFILE_DATA,cat="all",tech=null;
+
+const root=document.documentElement;
+function toggleTheme(){const l=root.dataset.theme==="light";if(l)delete root.dataset.theme;else root.dataset.theme="light";$("#theme").textContent=l?"☾":"☀"}
+$("#theme").onclick=toggleTheme;
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+const navIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("#menu a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section").forEach(s=>navIO.observe(s));
+const revIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");revIO.unobserve(e.target)}}),{threshold:.1});
+const watch=()=>document.querySelectorAll(".rev:not(.in)").forEach(r=>revIO.observe(r));
+
+function typer(words){const t=$("#type");let w=0,i=0,del=false;if(reduce){t.textContent="> "+words[0];return}
+(function tick(){const f=words[w];i+=del?-1:1;t.textContent="> "+f.slice(0,i);let d=del?35:75;
+if(!del&&i===f.length){del=true;d=1500}else if(del&&i===0){del=false;w=(w+1)%words.length;d=300}setTimeout(tick,d)})()}
+
+const countIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;countIO.unobserve(e.target);const n=+e.target.dataset.n;
+if(reduce){e.target.textContent=n+"+";return}let s=null;(function f(t){s=s||t;const p=Math.min((t-s)/1200,1);e.target.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(performance.now())}),{threshold:.6});
+
+function render(){
+$("#summary").textContent=D.summary;
+$("#stats").replaceChildren(...D.stats.map(s=>{const d=el("div","stat"),b=el("b","0");b.dataset.n=s.n;countIO.observe(b);d.append(b,el("span",null,s.label));return d}));
+$("#aboutText").replaceChildren(...D.about.map(t=>el("p",null,t)));
+$("#edu").replaceChildren(...D.education.map(e=>{const d=el("div");d.append(el("b",null,e.title),el("span",null,e.where+(e.note?" · "+e.note:"")));return d}));
+const cs=[["all","all"],["agent","agents"],["rag","rag"]];
+$("#filters").replaceChildren(...cs.map(c=>{const b=el("button","pill",c[1]);b.dataset.c=c[0];b.onclick=()=>{cat=c[0];tech=null;projects()};return b}));
+projects();
+$("#skillGrid").replaceChildren(...D.skills.map(g=>{const d=el("div","panel sk");d.append(el("h3",null,g.group));g.items.forEach(s=>{const b=el("button","chip",s);b.onclick=()=>{cat="all";tech=s;projects();$("#projects").scrollIntoView()};d.append(b)});return d}));
+$("#xp").replaceChildren(...D.experience.map((x,i)=>{const j=el("div","job"+(i===0?" open":"")),b=el("button");b.setAttribute("aria-expanded",i===0);
+b.append(el("h3",null,x.role),el("small",null,x.org+"  |  "+x.when));const u=el("ul");x.points.forEach(p=>u.append(el("li",null,p)));b.append(u);
+b.onclick=()=>{const o=j.classList.toggle("open");b.setAttribute("aria-expanded",o)};j.append(b);return j}));
+const T=D.training,tr=$("#train");tr.replaceChildren(el("h3",null,T.title),el("div","tag",T.where));const u=el("ul");T.points.forEach(p=>u.append(el("li",null,p)));tr.append(u);
+$("#certs").replaceChildren(...D.certs.map(c=>el("div","cert",c)));
+const L=D.links;
+$("#links").replaceChildren(...[["email: "+L.email,"mailto:"+L.email],["phone: "+L.phone,"tel:"+L.phone.replace(/\s/g,"")],["github: /eezan-qureshi",L.github],["linkedin: /in/eezan-qureshi",L.linkedin]].map(x=>{const a=el("a",null,x[0]);a.href=x[1];if(x[1].startsWith("http")){a.target="_blank";a.rel="noopener"}return a}));
+typer(D.roles);watch()}
+
+function projects(){
+document.querySelectorAll("#filters .pill").forEach(b=>b.classList.toggle("on",!tech&&b.dataset.c===cat));
+const q=tech&&tech.toLowerCase();
+const list=D.projects.filter(p=>(cat==="all"||p.cat===cat)&&(!q||p.tech.some(t=>t.toLowerCase().includes(q))));
+const g=$("#grid");g.replaceChildren();
+if(tech){const n=el("div","empty","Filter: "+tech+"  ");const c=el("button","pill","clear ✕");c.onclick=()=>{tech=null;projects()};n.append(c);g.append(n)}
+if(!list.length){g.append(el("div","empty","No project lists that skill yet. Still learning it."));return}
+list.forEach(p=>{const c=el("button","card");c.append(el("div","num","0"+p.num),el("h3",null,p.title),el("p",null,p.short));
+const tg=el("div","tags");p.tech.forEach(t=>tg.append(el("span","tag"+(q&&t.toLowerCase().includes(q)?" hit":""),t)));c.append(tg);
+c.onclick=()=>openProject(p);
+c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")};
+g.append(c)})}
+
+function openProject(p){const d=$("#dlg");d.replaceChildren();
+const x=el("button","sq","close ✕");x.style.float="right";x.onclick=()=>d.close();
+const tg=el("div","tags");p.tech.forEach(t=>tg.append(el("span","tag",t)));
+const a=el("a","btn p","Open on GitHub");a.href=p.github;a.target="_blank";a.rel="noopener";a.style.marginTop="18px";
+d.append(x,el("div","mono","project 0"+p.num),el("h3",null,p.title),el("p",null,p.long),tg,a);d.showModal()}
+$("#dlg").onclick=e=>{if(e.target===e.currentTarget)e.currentTarget.close()};
+
+/* command palette */
+const pal=$("#pal"),pi=$("#pi"),pl=$("#pl");let cmds=[],shown=[],sel=0;
+function buildCmds(){const go=(l,h)=>({l:"Go to "+l,k:"section",f:()=>{location.hash=h}});
+cmds=[go("About","#about"),go("Projects","#projects"),go("Skills","#skills"),go("Experience","#experience"),go("Contact","#contact"),
+...D.projects.map(p=>({l:"Open "+p.title,k:"project",f:()=>openProject(p)})),
+{l:"Open GitHub profile",k:"link",f:()=>open(D.links.github,"_blank","noopener")},
+{l:"Open LinkedIn",k:"link",f:()=>open(D.links.linkedin,"_blank","noopener")},
+{l:"Copy email",k:"action",f:()=>navigator.clipboard&&navigator.clipboard.writeText(D.links.email).catch(()=>{})},
+{l:"Toggle light/dark theme",k:"action",f:toggleTheme},
+{l:"Open terminal chat",k:"action",f:()=>setTerm(true)}]}
+function paint(){const q=pi.value.toLowerCase();shown=cmds.filter(c=>c.l.toLowerCase().includes(q));sel=Math.min(sel,Math.max(shown.length-1,0));
+pl.replaceChildren(...shown.map((c,i)=>{const li=el("li",i===sel?"sel":"",c.l);li.append(el("span",null,c.k));li.onclick=()=>run(c);return li}));
+if(!shown.length)pl.append(el("li",null,"No command found"))}
+function run(c){pal.close();setTimeout(c.f,50)}
+function openPal(){if(!D)return;buildCmds();pi.value="";sel=0;paint();pal.showModal();pi.focus()}
+pi.oninput=()=>{sel=0;paint()};
+pi.onkeydown=e=>{if(e.key==="ArrowDown"){e.preventDefault();sel=Math.min(sel+1,shown.length-1);paint()}else if(e.key==="ArrowUp"){e.preventDefault();sel=Math.max(sel-1,0);paint()}else if(e.key==="Enter"&&shown[sel])run(shown[sel])};
+pal.onclick=e=>{if(e.target===pal)pal.close()};
+$("#palBtn").onclick=openPal;$("#palBtn2").onclick=openPal;
+addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();pal.open?pal.close():openPal()}});
+
+/* terminal chat */
+const term=$("#term"),tlog=$("#tlog");
+function setTerm(o){term.classList.toggle("open",o);$("#fab").textContent=o?"✕ close":">_ ask";if(o)$("#ti").focus()}
+$("#fab").onclick=()=>setTerm(!term.classList.contains("open"));
+function say(c,t){const s=el("div",c,t);tlog.append(s);tlog.scrollTop=tlog.scrollHeight;return s}
+const HELP="Commands: projects, skills, experience, training, contact, clear\nOr ask a question in plain English.";
+async function ask(q){say("u","$ "+q);const l=q.toLowerCase();
+if(l==="help"){say("b",HELP);return}
+if(l==="clear"){tlog.replaceChildren();return}
+const m=say("e","...");
+try{const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:q})});if(!r.ok)throw 0;const t=(await r.json()).reply;m.className="b";
+if(reduce){m.textContent=t}else{let i=0;(function f(){i+=3;m.textContent=t.slice(0,i);tlog.scrollTop=tlog.scrollHeight;if(i<t.length)setTimeout(f,12)})()}}
+catch(e){m.textContent="Error: cannot reach the server. Is the backend running?"}}
+$("#tf").onsubmit=e=>{e.preventDefault();const v=$("#ti").value.trim();if(!v)return;$("#ti").value="";ask(v)};
+
+/* contact */
+$("#form").onsubmit=async e=>{e.preventDefault();const f=e.target,s=$("#status");s.textContent="sending...";
+try{const r=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(f)))});if(!r.ok)throw 0;s.textContent="Message saved. Thanks, Eezan will get back to you.";f.reset()}
+catch(x){s.textContent="Could not send. Check the details and that the backend is running."}};
+
+// Render from the profile data embedded in this page (no startup API dependency).
+render();
+watch();
+</script>
+</body>
+</html>
