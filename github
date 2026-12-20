@@ -1,4 +1,0 @@
-## Live Demo (Github Pages)
-https://eezan-qureshi.github.io/Eezan-Portfolio/
-
-Note: the terminal chat and contact form need the FASTAPI backend so they work only locally or in Docker, not on Github Pages.
